@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Restaurant Élégance</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+<!-- NAVBAR -->
+<header class="bg-white shadow fixed w-full z-50">
+  <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+    <h1 class="text-2xl font-bold text-orange-500">Élégance</h1>
+    <nav class="space-x-6 hidden md:block">
+      <a href="#accueil" class="hover:text-orange-500">Accueil</a>
+      <a href="#apropos" class="hover:text-orange-500">À propos</a>
+      <a href="#menu" class="hover:text-orange-500">Menu</a>
+      <a href="#reservation" class="hover:text-orange-500">Réservation</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="accueil" class="h-screen bg-cover bg-center flex items-center justify-center"
+style="background-image:url('https://images.unsplash.com/photo-1541542684-4a4d595a9a61');">
+
+  <div class="bg-black bg-opacity-60 p-10 rounded text-center text-white">
+    <h2 class="text-4xl md:text-6xl font-bold mb-4">Bienvenue chez Élégance</h2>
+    <p class="mb-6">Une expérience gastronomique unique</p>
+    <a href="#reservation" class="bg-orange-500 px-6 py-3 rounded hover:bg-orange-600">
+      Réserver maintenant
+    </a>
+  </div>
+</section>
+
+<!-- A PROPOS -->
+<section id="apropos" class="py-20 max-w-6xl mx-auto px-6">
+  <div class="grid md:grid-cols-2 gap-10 items-center">
+    <img src="https://images.unsplash.com/photo-1555992336-03a23c7b20ee" class="rounded-lg shadow">
+    <div>
+      <h2 class="text-3xl font-bold mb-4">À propos de nous</h2>
+      <p class="text-gray-600 mb-4">
+        Notre restaurant propose une cuisine raffinée avec des ingrédients frais et locaux.
+      </p>
+      <p class="text-gray-600">
+        Depuis plusieurs années, nous offrons une expérience culinaire exceptionnelle.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu" class="bg-gray-100 py-20">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+    <h2 class="text-3xl font-bold mb-10">Notre Menu</h2>
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <!-- Plat -->
+      <div class="bg-white rounded-lg shadow hover:shadow-lg transition">
+        <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d" class="rounded-t-lg">
+        <div class="p-4">
+          <h3 class="font-bold text-xl">Poulet rôti</h3>
+          <p class="text-gray-600">Savoureux et tendre</p>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-lg shadow hover:shadow-lg transition">
+        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c" class="rounded-t-lg">
+        <div class="p-4">
+          <h3 class="font-bold text-xl">Salade fraîche</h3>
+          <p class="text-gray-600">Healthy et légère</p>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-lg shadow hover:shadow-lg transition">
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38" class="rounded-t-lg">
+        <div class="p-4">
+          <h3 class="font-bold text-xl">Pizza maison</h3>
+          <p class="text-gray-600">Fromage fondant</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- RESERVATION -->
+<section id="reservation" class="py-20 max-w-4xl mx-auto px-6">
+  <h2 class="text-3xl font-bold text-center mb-10">Réservation</h2>
+
+  <form class="bg-white p-8 rounded-lg shadow space-y-6">
+
+    <div>
+      <label class="block mb-2">Nom</label>
+      <input type="text" class="w-full border p-3 rounded focus:outline-none focus:ring-2 focus:ring-orange-400" required>
+    </div>
+
+    <div>
+      <label class="block mb-2">Email</label>
+      <input type="email" class="w-full border p-3 rounded focus:ring-2 focus:ring-orange-400" required>
+    </div>
+
+    <div>
+      <label class="block mb-2">Date</label>
+      <input type="date" class="w-full border p-3 rounded focus:ring-2 focus:ring-orange-400" required>
+    </div>
+
+    <div>
+      <label class="block mb-2">Nombre de personnes</label>
+      <input type="number" class="w-full border p-3 rounded focus:ring-2 focus:ring-orange-400" required>
+    </div>
+
+    <div>
+      <label class="block mb-2">Message</label>
+      <textarea class="w-full border p-3 rounded focus:ring-2 focus:ring-orange-400"></textarea>
+    </div>
+
+    <button class="w-full bg-orange-500 text-white py-3 rounded hover:bg-orange-600">
+      Réserver
+    </button>
+
+  </form>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-gray-900 text-white text-center p-6">
+  <p>&copy; 2026 Restaurant Élégance - Tous droits réservés</p>
+</footer>
+
+</body>
+</html>
